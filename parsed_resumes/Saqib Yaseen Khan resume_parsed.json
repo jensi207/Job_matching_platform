@@ -1,0 +1,31 @@
+{
+    "full_name": "Saqib Yaseen",
+    "email": "saqibyaseen.76@gmail.com",
+    "phone": "9419007449",
+    "education": [
+        {
+            "institute": "B-Tech (Information Technology), BGSB University (November 2011)",
+            "degree": "",
+            "duration": "",
+            "score": ""
+        }
+    ],
+    "skills": [
+        "Incident Management",
+        "Jira",
+        "Postgres SQL",
+        "Python.",
+        "SQL",
+        "ServiceNow",
+        "Subscription-Based SaaS Product Onboarding",
+        "Web and Mobile Application Testing and Support.",
+        "Zendesk",
+        "and Support."
+    ],
+    "experience_titles": [
+        "🤝 I’m passionate about leading with empathy, inspiring teams, and solving",
+        "Senior Operations Engineer, Workspan (January 03, 2023 - Present)",
+        "Product (Longview) Implementation Consultant, Innovya Technologies (August 2022 - Dec",
+        "Collaborated with developers, analysts, and project managers to expedite incident resolutions using"
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "full_name": "Jensi Dholariya Ahmedabad",
+    "email": "jensidholariya207@gmail.com",
+    "phone": "8799447759",
+    "education": [
+        {
+            "institute": "Nirma University Ahmedabad, Gujarat",
+            "degree": "MCA",
+            "duration": "2024-2026",
+            "score": "CGPA: sem"
+        },
+        {
+            "institute": "K.S. School of Business Management & Information Technology Ahmedabad, Gujarat",
+            "degree": "B.Sc",
+            "duration": "2021-2024",
+            "score": "GPA: 3.61"
+        },
+        {
+            "institute": "Metrix Globel School Surat,Gujarat",
+            "degree": "",
+            "duration": "2019-2021",
+            "score": "GPA: 88.00%"
+        }
+    ],
+    "skills": [
+        "CSS",
+        "Database",
+        "Git",
+        "HTML",
+        "JavaScript",
+        "MYSQL",
+        "Misc",
+        "React",
+        "java",
+        "python"
+    ],
+    "experience_titles": [
+        "Lotus Beauty Care (2023-2024)",
+        "Collected and preprocessed data, applied feature engineering, and trained regression models to",
+        "Student management system",
+        "Project Title: Farm Connect"
+    ]
+}

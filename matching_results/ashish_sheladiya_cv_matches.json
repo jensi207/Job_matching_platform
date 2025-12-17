@@ -1,0 +1,66 @@
+{
+    "resume_name": "ashish_sheladiya_cv.pdf",
+    "candidate_name": "Ashish Sheladiya",
+    "best_match": {
+        "match_score": 76.0,
+        "matching_skills": [
+            "css",
+            "html",
+            "javascript"
+        ],
+        "matching_education": [
+            "Not Defined"
+        ],
+        "resume_name": "ashish_sheladiya_cv.pdf",
+        "job_post": "job_post1.pdf",
+        "job_title": "Not Defined",
+        "company_name": "Hapie Tech Solutions"
+    },
+    "all_matches": [
+        {
+            "match_score": 76.0,
+            "matching_skills": [
+                "css",
+                "html",
+                "javascript"
+            ],
+            "matching_education": [
+                "Not Defined"
+            ],
+            "resume_name": "ashish_sheladiya_cv.pdf",
+            "job_post": "job_post1.pdf",
+            "job_title": "Not Defined",
+            "company_name": "Hapie Tech Solutions"
+        },
+        {
+            "match_score": 61.49,
+            "matching_skills": [
+                "html",
+                "javascript",
+                "css"
+            ],
+            "matching_education": [
+                "M.Sc",
+                "B.Sc"
+            ],
+            "resume_name": "ashish_sheladiya_cv.pdf",
+            "job_post": "job_post3.pdf",
+            "job_title": "Frontend Developer Intern",
+            "company_name": "Hapie Tech Solutions"
+        },
+        {
+            "match_score": 14.74,
+            "matching_skills": [
+                "Not Defined"
+            ],
+            "matching_education": [
+                "M.Sc",
+                "B.Sc"
+            ],
+            "resume_name": "ashish_sheladiya_cv.pdf",
+            "job_post": "job_post2.pdf",
+            "job_title": "Software Developer (Backend)",
+            "company_name": "TechNova Solutions Pvt Ltd"
+        }
+    ]
+}

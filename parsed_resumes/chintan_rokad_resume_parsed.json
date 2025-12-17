@@ -1,0 +1,59 @@
+{
+    "full_name": "Chintan Rokad",
+    "email": "chintanrokad932@gmail.com",
+    "phone": "7203057589",
+    "education": [
+        {
+            "institute": "DharmsinhDesaiUniversity Nadiad,Gujarat",
+            "degree": "B.Tech",
+            "duration": "2016–May",
+            "score": ""
+        },
+        {
+            "institute": "",
+            "degree": "",
+            "duration": "",
+            "score": "GPA: 8.05"
+        },
+        {
+            "institute": "CreativeSankul Rajkot,Gujarat",
+            "degree": "",
+            "duration": "2014–April",
+            "score": ""
+        },
+        {
+            "institute": "",
+            "degree": "",
+            "duration": "",
+            "score": "GPA: 84.5%"
+        },
+        {
+            "institute": "Technical",
+            "degree": "",
+            "duration": "",
+            "score": ""
+        }
+    ],
+    "skills": [
+        "ACHIEVEMENTS",
+        "Data Structures and Algorithms",
+        "Elasticsearch",
+        "Frappe",
+        "GraphQL",
+        "Java Spring Boot",
+        "Javascript",
+        "Kafka",
+        "MongoDB",
+        "Postgres",
+        "Python - Django",
+        "RDS",
+        "Redis",
+        "Ruby On Rails",
+        "System Design"
+    ],
+    "experience_titles": [
+        "Thrive Bengaluru",
+        "BACKENDENGINEER July2023–Dec2024",
+        "DoctorC Hyderabad"
+    ]
+}

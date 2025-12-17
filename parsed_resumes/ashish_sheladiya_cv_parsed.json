@@ -1,0 +1,48 @@
+{
+    "full_name": "Ashish Sheladiya",
+    "email": "ashishsheladiya1997@gmail.com",
+    "phone": "9879475154",
+    "education": [
+        {
+            "institute": "K.S.SchoolofBusinessManagement&InformationTechnology Ahmedabad,Gujarat",
+            "degree": "M.Sc",
+            "duration": "2017-May",
+            "score": "GPA: 3.85"
+        },
+        {
+            "institute": "K.S.SchoolofBusinessManagement&InformationTechnology Ahmedabad,Gujarat",
+            "degree": "B.Sc",
+            "duration": "2014-May",
+            "score": "GPA: 3.43"
+        },
+        {
+            "institute": "SaraswatiVidyaMandir Ahmedabad,Gujarat",
+            "degree": "",
+            "duration": "2012-April",
+            "score": "GPA: 80.43%"
+        }
+    ],
+    "skills": [
+        "AngularJS",
+        "Bootstrap",
+        "CSS",
+        "Database",
+        "Git",
+        "HTML",
+        "Javascript",
+        "Misc",
+        "MySQL",
+        "Postgresql",
+        "RubyOnRails",
+        "SQLLite"
+    ],
+    "experience_titles": [
+        "PromobiTechnologies Pune",
+        "ProductEngineer June2022-Present",
+        "MoonTechnolabs Ahmedabad,Gujarat",
+        "RORDeveloper Nov2021-June2022",
+        "NeosoftTechnologies Ahmedabad,Gujarat",
+        "RORDeveloper Jan2021-Nov2021",
+        "RORDeveloper Jan2019-Jan2021"
+    ]
+}
